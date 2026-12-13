@@ -1,0 +1,17 @@
+{
+  "station": "가산디지털단지역",
+  "segments": [
+    {
+      "service_link_id": "1170007700",
+      "road_name": "디지털로 10길",
+      "day_of_week": "금",
+      "avg_19h": 17.67
+    },
+    {
+      "service_link_id": "1170007800",
+      "road_name": "디지털로 10길",
+      "day_of_week": "금",
+      "avg_19h": 13.36
+    }
+  ]
+}
